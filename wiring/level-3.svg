@@ -1,1 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1180" viewBox="0 0 1440 1180"><title>Свет за окном</title><g font-family="Arial, sans-serif"><rect x="0" y="0" width="1440" height="1180" fill="#0c1421" rx="0"/><text x="55" y="51" fill="#8acaff" font-weight="600" font-size="22" text-anchor="start">CYBER METRO    /    ESP32                                      УРОВЕНЬ   03</text><text x="55" y="114" fill="#eaf3ff" font-weight="600" font-size="48" text-anchor="start">Свет за окном</text><text x="1380" y="110" fill="#ffd380" font-weight="600" font-size="25" text-anchor="end">Проект • не проверено</text><text x="55" y="173" fill="#bac8ff" font-weight="600" font-size="26" text-anchor="start">01   /   Вариант для адресной ленты 12 В с входом DIN</text><rect x="55" y="199" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="199" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 227H881" stroke="#ffac70" stroke-width="4"/><circle cx="559" cy="227" r="7" fill="#ffac70"/><circle cx="881" cy="227" r="7" fill="#ffac70"/><text x="77" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">БП 12 В • плюс</text><text x="903" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Лента • +12 V</text><rect x="590" y="205" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="234" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">через F3</text><rect x="55" y="271" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="271" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 299H881" stroke="#bdd1e2" stroke-width="4"/><circle cx="559" cy="299" r="7" fill="#bdd1e2"/><circle cx="881" cy="299" r="7" fill="#bdd1e2"/><text x="77" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">БП 12 В • минус</text><text x="903" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Лента • GND</text><rect x="590" y="277" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="306" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">силовой возврат</text><rect x="55" y="343" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="343" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 371H881" stroke="#bdd1e2" stroke-width="4"/><circle cx="559" cy="371" r="7" fill="#bdd1e2"/><circle cx="881" cy="371" r="7" fill="#bdd1e2"/><text x="77" y="379" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">ESP32 • GND</text><text x="903" y="379" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Минус БП и земля ленты</text><rect x="590" y="349" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="378" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">общий 0 В</text><text x="55" y="473" fill="#bac8ff" font-weight="600" font-size="26" text-anchor="start">02   /   Короткая линия данных • вариант с 74AHCT125, DIP-14</text><rect x="55" y="499" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="499" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 527H881" stroke="#ffac70" stroke-width="4"/><circle cx="559" cy="527" r="7" fill="#ffac70"/><circle cx="881" cy="527" r="7" fill="#ffac70"/><text x="77" y="535" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">DC-DC • выход 5 В</text><text x="903" y="535" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">74AHCT125 • VCC (14)</text><rect x="590" y="505" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="534" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">питание буфера</text><rect x="55" y="571" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="571" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 599H881" stroke="#bdd1e2" stroke-width="4"/><circle cx="559" cy="599" r="7" fill="#bdd1e2"/><circle cx="881" cy="599" r="7" fill="#bdd1e2"/><text x="77" y="607" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Общий 0 В</text><text x="903" y="607" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">GND (7) и 1OE (1)</text><rect x="590" y="577" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="606" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">земля и выбор</text><rect x="55" y="643" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="643" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 671H881" stroke="#ffdc80" stroke-width="4"/><circle cx="559" cy="671" r="7" fill="#ffdc80"/><circle cx="881" cy="671" r="7" fill="#ffdc80"/><text x="77" y="679" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">VCC (14)</text><text x="903" y="679" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">GND (7)</text><rect x="590" y="649" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="678" fill="#ffdc80" font-weight="600" font-size="21" text-anchor="middle">100 нФ рядом</text><rect x="55" y="715" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="715" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 743H881" stroke="#67dfff" stroke-width="4"/><circle cx="559" cy="743" r="7" fill="#67dfff"/><circle cx="881" cy="743" r="7" fill="#67dfff"/><text x="77" y="751" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">ESP32 • D18</text><text x="903" y="751" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">74AHCT125 • 1A (2)</text><rect x="590" y="721" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="750" fill="#67dfff" font-weight="600" font-size="21" text-anchor="middle">сигнал 3,3 В</text><rect x="55" y="787" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="787" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 815H881" stroke="#67dfff" stroke-width="4"/><circle cx="559" cy="815" r="7" fill="#67dfff"/><circle cx="881" cy="815" r="7" fill="#67dfff"/><text x="77" y="823" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">74AHCT125 • 1Y (3)</text><text x="903" y="823" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Лента • DIN по стрелке</text><rect x="590" y="793" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="822" fill="#67dfff" font-weight="600" font-size="21" text-anchor="middle">через 330 Ом</text><rect x="55" y="859" width="504" height="56" fill="#1c2a3e" rx="10"/><rect x="881" y="859" width="504" height="56" fill="#1c2a3e" rx="10"/><path d="M559 887H881" stroke="#bdd1e2" stroke-width="4"/><circle cx="559" cy="887" r="7" fill="#bdd1e2"/><circle cx="881" cy="887" r="7" fill="#bdd1e2"/><text x="77" y="895" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Общий 0 В</text><text x="903" y="895" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Выводы 4, 5, 9, 10, 12, 13</text><rect x="590" y="865" width="260" height="44" fill="#0c1421" rx="10"/><text x="720" y="894" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">свободные входы</text><rect x="55" y="972" width="1330" height="170" fill="#172335" rx="10"/><text x="80" y="1017" fill="#ffe09f" font-weight="600" font-size="21" text-anchor="start">Сначала подтвердить тип контроллера, напряжение, DIN и полярность. Выводы 6, 8, 11 свободны.</text><text x="80" y="1061" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">F3 — защита у БП. Дубли питания проверять прозвонкой. Не подключать 12 В к D18 или DIN.</text><text x="80" y="1105" fill="#cbd7ea" font-weight="600" font-size="19" text-anchor="start">Разместить БП и ESP32 рядом с лентой. Для линии 7–10 м нужен отдельный расчёт. Прошивка D18 пока не управляет.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1180" viewBox="0 0 1440 1180">
+  <title>Свет за окном</title>
+  <g font-family="Arial, sans-serif">
+
+    <g id="header">
+      <rect x="0" y="0" width="1440" height="1180" fill="#0c1421" rx="0" />
+      <text x="55" y="51" fill="#8acaff" font-weight="600" font-size="22" text-anchor="start">CYBER METRO    /    ESP32                                      УРОВЕНЬ   03</text>
+      <text x="55" y="114" fill="#eaf3ff" font-weight="600" font-size="48" text-anchor="start">Свет за окном</text>
+      <text x="1380" y="110" fill="#ffd380" font-weight="600" font-size="25" text-anchor="end">Проект • не проверено</text>
+    </g>
+
+    <g id="section-1">
+      <text x="55" y="173" fill="#bac8ff" font-weight="600" font-size="26" text-anchor="start">01   /   Вариант для адресной ленты 12 В с входом DIN</text>
+
+      <g id="connection-1-1">
+        <rect x="55" y="199" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="199" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 227H881" stroke="#ffac70" stroke-width="4" />
+        <circle cx="559" cy="227" r="7" fill="#ffac70" />
+        <circle cx="881" cy="227" r="7" fill="#ffac70" />
+        <text x="77" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">БП 12 В • плюс</text>
+        <text x="903" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Лента • +12 V</text>
+        <rect x="590" y="205" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="234" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">через F3</text>
+      </g>
+
+      <g id="connection-1-2">
+        <rect x="55" y="271" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="271" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 299H881" stroke="#bdd1e2" stroke-width="4" />
+        <circle cx="559" cy="299" r="7" fill="#bdd1e2" />
+        <circle cx="881" cy="299" r="7" fill="#bdd1e2" />
+        <text x="77" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">БП 12 В • минус</text>
+        <text x="903" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Лента • GND</text>
+        <rect x="590" y="277" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="306" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">силовой возврат</text>
+      </g>
+
+      <g id="connection-1-3">
+        <rect x="55" y="343" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="343" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 371H881" stroke="#bdd1e2" stroke-width="4" />
+        <circle cx="559" cy="371" r="7" fill="#bdd1e2" />
+        <circle cx="881" cy="371" r="7" fill="#bdd1e2" />
+        <text x="77" y="379" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">ESP32 • GND</text>
+        <text x="903" y="379" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Минус БП и земля ленты</text>
+        <rect x="590" y="349" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="378" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">общий 0 В</text>
+      </g>
+    </g>
+
+    <g id="section-2">
+      <text x="55" y="473" fill="#bac8ff" font-weight="600" font-size="26" text-anchor="start">02   /   Короткая линия данных • вариант с 74AHCT125, DIP-14</text>
+
+      <g id="connection-2-1">
+        <rect x="55" y="499" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="499" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 527H881" stroke="#ffac70" stroke-width="4" />
+        <circle cx="559" cy="527" r="7" fill="#ffac70" />
+        <circle cx="881" cy="527" r="7" fill="#ffac70" />
+        <text x="77" y="535" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">DC-DC • выход 5 В</text>
+        <text x="903" y="535" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">74AHCT125 • VCC (14)</text>
+        <rect x="590" y="505" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="534" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">питание буфера</text>
+      </g>
+
+      <g id="connection-2-2">
+        <rect x="55" y="571" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="571" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 599H881" stroke="#bdd1e2" stroke-width="4" />
+        <circle cx="559" cy="599" r="7" fill="#bdd1e2" />
+        <circle cx="881" cy="599" r="7" fill="#bdd1e2" />
+        <text x="77" y="607" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Общий 0 В</text>
+        <text x="903" y="607" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">GND (7) и 1OE (1)</text>
+        <rect x="590" y="577" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="606" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">земля и выбор</text>
+      </g>
+
+      <g id="connection-2-3">
+        <rect x="55" y="643" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="643" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 671H881" stroke="#ffdc80" stroke-width="4" />
+        <circle cx="559" cy="671" r="7" fill="#ffdc80" />
+        <circle cx="881" cy="671" r="7" fill="#ffdc80" />
+        <text x="77" y="679" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">VCC (14)</text>
+        <text x="903" y="679" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">GND (7)</text>
+        <rect x="590" y="649" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="678" fill="#ffdc80" font-weight="600" font-size="21" text-anchor="middle">100 нФ рядом</text>
+      </g>
+
+      <g id="connection-2-4">
+        <rect x="55" y="715" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="715" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 743H881" stroke="#67dfff" stroke-width="4" />
+        <circle cx="559" cy="743" r="7" fill="#67dfff" />
+        <circle cx="881" cy="743" r="7" fill="#67dfff" />
+        <text x="77" y="751" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">ESP32 • D18</text>
+        <text x="903" y="751" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">74AHCT125 • 1A (2)</text>
+        <rect x="590" y="721" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="750" fill="#67dfff" font-weight="600" font-size="21" text-anchor="middle">сигнал 3,3 В</text>
+      </g>
+
+      <g id="connection-2-5">
+        <rect x="55" y="787" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="787" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 815H881" stroke="#67dfff" stroke-width="4" />
+        <circle cx="559" cy="815" r="7" fill="#67dfff" />
+        <circle cx="881" cy="815" r="7" fill="#67dfff" />
+        <text x="77" y="823" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">74AHCT125 • 1Y (3)</text>
+        <text x="903" y="823" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Лента • DIN по стрелке</text>
+        <rect x="590" y="793" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="822" fill="#67dfff" font-weight="600" font-size="21" text-anchor="middle">через 330 Ом</text>
+      </g>
+
+      <g id="connection-2-6">
+        <rect x="55" y="859" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <rect x="881" y="859" width="504" height="56" fill="#1c2a3e" rx="10" />
+        <path d="M559 887H881" stroke="#bdd1e2" stroke-width="4" />
+        <circle cx="559" cy="887" r="7" fill="#bdd1e2" />
+        <circle cx="881" cy="887" r="7" fill="#bdd1e2" />
+        <text x="77" y="895" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Общий 0 В</text>
+        <text x="903" y="895" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Выводы 4, 5, 9, 10, 12, 13</text>
+        <rect x="590" y="865" width="260" height="44" fill="#0c1421" rx="10" />
+        <text x="720" y="894" fill="#bdd1e2" font-weight="600" font-size="21" text-anchor="middle">свободные входы</text>
+      </g>
+    </g>
+
+    <g id="notes">
+      <rect x="55" y="972" width="1330" height="170" fill="#172335" rx="10" />
+      <text x="80" y="1017" fill="#ffe09f" font-weight="600" font-size="21" text-anchor="start">Сначала подтвердить тип контроллера, напряжение, DIN и полярность. Выводы 6, 8, 11 свободны.</text>
+      <text x="80" y="1061" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">F3 — защита у БП. Дубли питания проверять прозвонкой. Не подключать 12 В к D18 или DIN.</text>
+      <text x="80" y="1105" fill="#cbd7ea" font-weight="600" font-size="19" text-anchor="start">Разместить БП и ESP32 рядом с лентой. Для линии 7–10 м нужен отдельный расчёт. Прошивка D18 пока не управляет.</text>
+    </g>
+  </g>
+</svg>
