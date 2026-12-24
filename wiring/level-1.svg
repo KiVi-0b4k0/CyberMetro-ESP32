@@ -19,9 +19,9 @@
         <circle cx="559" cy="227" r="7" fill="#ffac70" />
         <circle cx="881" cy="227" r="7" fill="#ffac70" />
         <text x="77" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">БП 12 В • плюс</text>
-        <text x="903" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Шина +12 В сигналов</text>
+        <text x="903" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Шина +12 В коробки</text>
         <rect x="590" y="205" width="260" height="44" fill="#0c1421" rx="10" />
-        <text x="720" y="234" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">через F1</text>
+        <text x="720" y="234" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">F1 • 2 А</text>
       </g>
 
       <g id="connection-1-2">
@@ -30,10 +30,10 @@
         <path d="M559 299H881" stroke="#ffac70" stroke-width="4" />
         <circle cx="559" cy="299" r="7" fill="#ffac70" />
         <circle cx="881" cy="299" r="7" fill="#ffac70" />
-        <text x="77" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Шина +12 В сигналов</text>
+        <text x="77" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Шина +12 В коробки</text>
         <text x="903" y="307" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">VIN+ обоих XY-MOS и IN+ DC-DC</text>
         <rect x="590" y="277" width="260" height="44" fill="#0c1421" rx="10" />
-        <text x="720" y="306" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">три ветви</text>
+        <text x="720" y="306" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">уровень 1</text>
       </g>
 
       <g id="connection-1-3">
@@ -129,7 +129,7 @@
       <rect x="55" y="972" width="1330" height="170" fill="#172335" rx="10" />
       <text x="80" y="1017" fill="#ffe09f" font-weight="600" font-size="21" text-anchor="start">OUT− двух каналов держать раздельно. Не соединять их с GND.</text>
       <text x="80" y="1061" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">Если GND уже общий через USB и преобразователь, отдельная перемычка не нужна.</text>
-      <text x="80" y="1105" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">F1 подбирают по нагрузке и проводке. Сетевой вход блока питания здесь не показан.</text>
+      <text x="80" y="1105" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">После F1 питание идёт через DC-разъём в коробку. От той же шины питается уровень 2.</text>
     </g>
   </g>
 </svg>

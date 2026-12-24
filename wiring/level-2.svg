@@ -18,10 +18,10 @@
         <path d="M559 227H881" stroke="#ffac70" stroke-width="4" />
         <circle cx="559" cy="227" r="7" fill="#ffac70" />
         <circle cx="881" cy="227" r="7" fill="#ffac70" />
-        <text x="77" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">БП 12 В • плюс</text>
+        <text x="77" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Шина +12 В коробки</text>
         <text x="903" y="235" fill="#eaf3ff" font-weight="600" font-size="23" text-anchor="start">Mini560 PRO • IN+</text>
         <rect x="590" y="205" width="260" height="44" fill="#0c1421" rx="10" />
-        <text x="720" y="234" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">через F2</text>
+        <text x="720" y="234" fill="#ffac70" font-weight="600" font-size="21" text-anchor="middle">после F1</text>
       </g>
 
       <g id="connection-1-2">
@@ -129,7 +129,7 @@
       <rect x="55" y="972" width="1330" height="170" fill="#172335" rx="10" />
       <text x="80" y="1017" fill="#ffe09f" font-weight="600" font-size="21" text-anchor="start">Слот microSD расположен на DFPlayer. По умолчанию красный — 0001.mp3, зелёный — 0002.mp3.</text>
       <text x="80" y="1061" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">ESP32 питается как на схеме 1. Плюсы двух преобразователей держать раздельно.</text>
-      <text x="80" y="1105" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">TX плеера, D16 и SPK1/2 свободны. F2 — защита ветви плеера. Питание колонки отдельное.</text>
+      <text x="80" y="1105" fill="#cbd7ea" font-weight="600" font-size="21" text-anchor="start">TX плеера, D16 и SPK1/2 свободны. F1 общий для уровней 1 и 2. Питание колонки отдельное.</text>
     </g>
   </g>
 </svg>
